@@ -2,7 +2,7 @@
 
 시행일: 2026년 11월 28일
 
-"들어라! AR 시그널 헌터"(이하 "앱")는 개인을 식별할 수 있는 정보를 수집하거나 저장하거나 외부로 보내지 않습니다. 회원 가입과 로그인이 없고, 광고와 이용 분석 도구를 쓰지 않습니다.
+"들어라! AR 시그널 헌터"(이하 "앱")는 회원 가입과 로그인이 없고, 광고와 이용 분석 도구를 쓰지 않습니다. 앱이 직접 수집하거나 저장하는 개인 정보는 없습니다. 다만 앱이 사용하는 ARCore와 Unity 엔진이 아래 "제3자가 제공하는 기능"에 적은 데이터를 수집합니다.
 
 ## 앱이 사용하는 권한
 
@@ -16,7 +16,7 @@
 
 ## 제3자가 제공하는 기능
 
-- 이 앱은 Google Play Services for AR(ARCore)에서 실행됩니다. ARCore는 Google이 제공하며 Google 개인정보처리방침(https://policies.google.com/privacy)이 적용됩니다.
+- 이 앱은 Google Play Services for AR(ARCore)에서 실행됩니다. ARCore는 Google 계정 식별자 또는 기기 식별자, 성능 및 진단 데이터, ARCore 기능 사용 기록을 자동으로 수집하며, Google은 이를 분석과 품질 개선에 사용합니다. 이 데이터는 전송 중에 암호화되며, Google 개인정보처리방침(https://policies.google.com/privacy)이 적용됩니다.
 - 이 앱은 Unity 엔진으로 만들었습니다. Unity 엔진은 기기 모델과 운영체제 버전 같은 익명 기기 통계를 Unity로 보낼 수 있으며, 여기에는 Unity 개인정보처리방침(https://unity.com/legal/privacy-policy)이 적용됩니다.
 
 ## 아동
